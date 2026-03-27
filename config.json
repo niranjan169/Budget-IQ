@@ -1,0 +1,8 @@
+{
+  "targetNeedsPercent": 50.0,
+  "targetWantsPercent": 30.0,
+  "targetSavingsPercent": 20.0,
+  "anomalyThresholdMultiplier": 2.0,
+  "reportFileName": "report.txt",
+  "logFileName": "logs/app.log"
+}
